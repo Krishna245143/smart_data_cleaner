@@ -140,4 +140,7 @@ smart_data_cleaner/
 │   └── __init__.py
 │
 ├── main.py
+
 └── requirements.txt
+
+python main.py --file sales_test_data.csv
